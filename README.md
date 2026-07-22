@@ -1,3 +1,5 @@
+![SAP AI Launchpad Explained Simply — free beginner guide by Pavan Kalyan Siriki](./banner.png)
+
 # SAP AI, Simplified
 
 ![Status](https://img.shields.io/badge/status-actively--learning-brightgreen)
